@@ -20,11 +20,15 @@ SFTP and FTPS server are referred as server on this page.
 `/ssb login <user> <password1> <password2>`
 1. <user> username of the database
 2. <password1> first password of the database
-3. <password2> second passoword of the database
+3. <password2> second password of the database
 
 
 `/ssb removeServer <host>`
 1. <host> hostname of the server you want to remove
 
 
-`/ssb `
+`/ssb setLogin <user> <password1> <password2>`
+**Keep in mind this information, you aren't able to recover them**
+1. <user> set the user of the database
+2. <password1> set the first password of the database
+3. <password2> set the second password of the database
