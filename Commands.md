@@ -15,3 +15,9 @@ SFTP and FTPS server are referred as server on this page.
 
 `/ssb enableAutoSaver`
 1. <delay> Set the frequency of backups 1H, 0.5H, 3D, 7D
+
+
+`/ssb login`
+1. <user> username of the database
+2. <password1> first password of the database
+3. <password2> second passoword of the database
