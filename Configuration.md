@@ -25,4 +25,4 @@ You will find the configuration file (config.yml) in the /plugins/SecureServerRe
 `DeleteZipIfFailed:` Set to true if the backup should be deleted even if the Upload failed
 
 ***
-Delete the server.mv.db file in the plugins folder to reset password. All saved hosts will be deleted
+Delete the server.mv.db file in the plugins folder to reset password. All saved hosts will be deleted.
