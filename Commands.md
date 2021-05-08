@@ -12,5 +12,6 @@ SFTP and FTPS server are referred as server on this page.
 5. <path> directory to save the backup on the server. End with / on Unix based systems and \ on Windows
 6. <sftp> Write _sftp_ to enable sftp mode, leave blank to run in ftps mode
 
+
 `/ssb enableAutoSaver`
 1. <delay> Set the frequency of backups 1H, 0.5H, 3D, 7D
