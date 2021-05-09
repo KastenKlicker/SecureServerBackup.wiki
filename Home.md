@@ -1,7 +1,7 @@
 Welcome to the SecureServerBackup wiki!
 
 SecureServerBackup is a more secure version of ZombieStriker's [ServerRestorer](https://github.com/ZombieStriker/ServerRestorer).
-It's purpose is to upload your Minecraft server backups securely to remote SFTP or FTPS servers.
+Its purpose is to upload your Minecraft server backups securely to remote SFTP or FTPS servers.
 
 [Features of ServerRestorer](https://www.spigotmc.org/resources/serverrestorer.48853/) (list shortened):
 * Backs-up the full server directory, including plugins, worlds, and config/property files.
