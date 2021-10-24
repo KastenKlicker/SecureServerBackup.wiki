@@ -1,1 +1,1 @@
-![](https://images.kastenklicker.de/upload/2021/05/08/20210508193030-1162bc25.png)
+![](https://papermc.io/forums/uploads/default/original/2X/6/6870be1c55ce8dea3419ef43dc13c662c0c55ad1.png)
