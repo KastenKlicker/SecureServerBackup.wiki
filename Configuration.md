@@ -1,24 +1,25 @@
 # Configuration
 
-You will find the configuration file (config.yml) in the /plugins/SecureServerRestorer/ folder.
+You will find the configuration file (config.yml) in the /plugins/SecureServerBackup/ directory.
+You have to start the server once with the plugin installed to generate the default configuration file.
 
-`getBackupFileDirectory:` Where are the backups stored
+`backupFolder:` Where are the backups stored
 
-`saveServerJar:` Set to true if the server jar should be backuped
+`maxBackupFolderSize:` The maximum backup size in Gigabyte
 
-`savePluginJars:` Set to true if the plugin jars should be backuped
+`excludeFiles:` List of files which should be excluded 
 
-`AutosaveDelay:` Delay between backups, time format in days D and hours H (E.G. 0.5H, 6H, 1D, 7D...)
+`uploadProtocol:` Which protocol should be used for uploading. Possible values sftp and ftps. Default: No upload
 
-`enableautoSaving:` Should the server autosave
+`hostname:` Hostname or IP address of remote server
 
-`EnableFTPS:` Set to true if backup should be saved to an FTPS server
+`port:` Port of remote server, 22 default for SFTP / 21 default for FTPS
 
-`EnableSFTP:` Set to true if backup should be saved to SFTP server
+`username:` Username of remote server user
 
-`MaxSaveSize:` max size of backup folder, if limit reached the oldest file will be deleted
+`authentication:` Private RSA Key without password or just plain password for SFTP / password for FTPS
 
-`MaxFileSaved:` max number of backups saved, if limit reached the oldest file will be deleted
+`knownHosts:` k
 
 `DeleteZipOnFTPTransfer:` Set to true if the backup should be deleted if uploaded successfully
 
