@@ -1,5 +1,3 @@
-# First steps
-
 What to do when the plugin is started the first time.
 
 
