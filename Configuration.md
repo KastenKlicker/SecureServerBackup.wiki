@@ -1,5 +1,3 @@
-# Configuration
-
 You will find the configuration file (config.yml) in the /plugins/SecureServerBackup/ directory.
 You have to start the server once with the plugin installed to generate the default configuration file.
 
